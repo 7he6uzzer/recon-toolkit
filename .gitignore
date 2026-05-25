@@ -1,0 +1,22 @@
+# Scan outputs - never commit these
+reports/*
+!reports/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
+*.env
+
+# Temp wordlists downloaded at runtime
+/tmp/
+
+# IDE
+.vscode/
+.idea/

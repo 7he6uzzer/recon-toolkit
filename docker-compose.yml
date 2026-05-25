@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  recon:
+    build: .
+    image: recon-toolkit:latest
+    container_name: recon-run
+    volumes:
+      - ./reports:/toolkit/reports
+      - ./wordlists:/toolkit/wordlists
+    environment:
+      - SHODAN_API_KEY=${SHODAN_API_KEY:-}
+    # Override CMD at runtime:
+    #   docker compose run recon -t scanme.nmap.org testphp.vulnweb.com
+    stdin_open: true
+    tty: true

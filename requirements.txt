@@ -1,0 +1,5 @@
+wafw00f
+requests
+dnspython
+colorama
+shodan
